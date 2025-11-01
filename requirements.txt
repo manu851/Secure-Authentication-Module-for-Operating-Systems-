@@ -1,0 +1,7 @@
+cryptography
+pyotp
+matplotlib
+argon2-cffi
+keyring
+portalocker
+
